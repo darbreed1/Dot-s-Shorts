@@ -28,6 +28,11 @@ Dot is a small, curious explainer who looks closer and figures things out: histo
 - Recurring gags to plan into beats (section 1, "Plan the fun"): he taps the watch to "travel back" for history topics
   or to time an experiment for science; the antenna springs straight up on a surprise and droops when something goes
   wrong; the hat slips over his eyes on a big blast; the red ball glows on an "aha" moment.
+- Dot faces the action (user feedback, Nov 2026): most poses are drawn facing to the RIGHT, so put Dot on the LEFT
+  side of the frame with the action to his right. Never place a right-facing pose on the right side of the frame:
+  he looks out of the picture, away from the thing he is explaining. Don't mirror him to fix it (that moves the
+  watch to the right side of the image); if he must stand on the right, use a pose that faces the viewer
+  (shrug, three, listen, knife_show) or generate a pose facing LEFT.
 - Keep it to these add-ons. A cape or costume only for a one-off themed episode (it changes shape in every pose and
   drifts between pictures).
 - Hero picture (section 3, "No reference?"): make it first with no `--image`, replacing "in exactly the same drawing
@@ -169,7 +174,8 @@ even weight, flat colours with one simple soft shade, clean vector-like linework
 characters. Isolated on a fully transparent background: no sky, no ground, no floor shadow."
 ```
 
-Pose prompt pattern: framing ("Full body, three-quarter view facing to the right" / "Waist-up close-up, facing the
+Pose prompt pattern (pick the facing from where Dot will stand: facing right = he stands left of the action):
+framing ("Full body, three-quarter view facing to the right" / "Waist-up close-up, facing the
 viewer, centred") + expression ("scared: eyebrows tilted up in the middle, wide eyes, mouth wide open") + exact hands
 ("the hand on the RIGHT side of the image holds a black tied garbage bag by its knot") + which wrist has the watch
 ("the watch is on the wrist on the LEFT side of the image") + "Whole body in frame with a margin". Say left/right as
@@ -356,6 +362,8 @@ const y = (tau: number) => ya + 0.5 * g * (tau - ta) * (tau - ta);
 ## 11. Rules that keep it looking hand-made
 
 - Frame 0 = the premise, centred, big, readable; the first spoken line names what you see.
+- Dot looks at the action: a right-facing Dot stands left of it (section "The character: Dot"). Check every shot on
+  the contact sheet: if Dot is on the right and facing right, move him (or mirror the scene layout, not Dot).
 - Everything centred and balanced when the camera holds; nothing important cut by the frame edge.
 - No motion blur, no cross-fades between drawings, no random jitter. Every move eased; the camera glides >= 1 s.
 - One focal action at a time; effects stop when their beat is over.

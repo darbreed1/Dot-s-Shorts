@@ -37,6 +37,9 @@ After finishing anything (script, episode, catalog change), commit and push so t
 - Reference picture for every new pose: `dot-studio/images/dot/dot-hero.png`.
 - Voice is locked: Higgsfield `seed_audio`, preset voice "Archie"
   (`bd072316-f77c-588b-b6e5-e46b9b03d008`), `pitch_rate` 2, `speech_rate` 3, 48 kHz wav.
+- Dot faces the action: most poses face right, so he stands on the LEFT with the action to his right. A right-facing
+  Dot on the right of the frame looks away from what he's explaining (user feedback 2026-11-19; earlier episodes did
+  this). Don't mirror him (the watch would swap sides); on the right use a facing-the-viewer pose or a left-facing one.
 - Personality: curious and fair, never mocking. No "!" lines, no hype words, no greetings or calls to action.
 - Real people (scientists, officials) are never drawn as characters: use faceless pictograms
   (`src/kit/effects/Pictogram.tsx`), objects or Dot's reaction instead.
@@ -111,10 +114,12 @@ Keep this table in step with `catalog.json` (add a row when an episode is finish
 | 2026-11-03 | crocodiles-survived | Why did crocodiles survive the asteroid? | current affairs | animals-nature | 30.9 s |
 | 2026-11-03 | falling-longform | What actually happens when you fall (long-form, 16:9; 4 chapter Shorts FallingShort1-4) | fun fact | science-tech | 6 min 59 s |
 | 2026-11-03 | pickaxe-mountain-fallout | Would bombing Pickaxe Mountain cause nuclear fallout? | trending | science-tech | 32.1 s |
+| 2026-11-04 | walking-proteins-longform | Something is walking inside you (long-form, 16:9; 5 chapter Shorts WalkingShort1-5) | fun fact | human-body | 5 min 40 s |
+| 2026-11-19 | fish-out-of-water-longform | How long can a fish survive out of water? (long-form, 16:9; 7 chapter Shorts FishShort1-7) | trending | animals-nature | 6 min 50 s |
 
-Content types so far: current affairs 4, fun fact 3 (one long-form), trending 2, niche 1. Coverage gaps to fill
-next: no human-body or everyday-mysteries episode yet (wrinkly-fingers and recorded-voice are ready to go);
-niche is the thinnest type.
+Content types so far: current affairs 4, fun fact 5 (three long-forms), trending 3 (one long-form), niche 1. Coverage gaps to fill
+next: no everyday-mysteries episode yet (recorded-voice is ready to go); human-body has only the walking-proteins
+long-form (wrinkly-fingers is ready); niche is the thinnest type.
 
 ## Scripts not produced yet
 

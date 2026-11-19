@@ -1,0 +1,114 @@
+1
+00:02:00,820 --> 00:02:02,860
+We know it walks,
+because it limps.
+
+2
+00:02:03,360 --> 00:02:06,240
+Inside your cells, a protein
+called kinesin carries
+
+3
+00:02:06,240 --> 00:02:07,740
+cargo along tiny tracks.
+
+4
+00:02:08,400 --> 00:02:11,220
+For years, scientists
+argued about how it used its
+
+5
+00:02:11,220 --> 00:02:12,020
+two feet.
+
+6
+00:02:12,240 --> 00:02:14,800
+Maybe it walked, with the
+feet taking turns in front,
+
+7
+00:02:15,120 --> 00:02:15,920
+like ours.
+
+8
+00:02:16,320 --> 00:02:17,960
+Or maybe it moved
+like an inchworm.
+
+9
+00:02:18,560 --> 00:02:21,460
+The same foot always in
+front, the back one shuffling
+
+10
+00:02:21,460 --> 00:02:22,260
+up behind.
+
+11
+00:02:22,680 --> 00:02:23,840
+So how do you tell them apart?
+
+12
+00:02:24,380 --> 00:02:27,780
+In 2003, a team at Stanford
+used a laser to follow
+
+13
+00:02:27,780 --> 00:02:30,980
+single kinesin molecules
+and timed every step.
+
+14
+00:02:31,560 --> 00:02:33,340
+The pauses between
+steps went fast.
+
+15
+00:02:33,840 --> 00:02:34,640
+Slow.
+
+16
+00:02:34,840 --> 00:02:35,640
+Fast.
+
+17
+00:02:35,640 --> 00:02:36,440
+Slow.
+
+18
+00:02:36,580 --> 00:02:38,320
+One leg was always the slow one.
+
+19
+00:02:38,860 --> 00:02:39,660
+It limps.
+
+20
+00:02:40,000 --> 00:02:40,820
+And that's the giveaway.
+
+21
+00:02:41,480 --> 00:02:44,420
+An inchworm can't limp,
+because the same foot always
+
+22
+00:02:44,420 --> 00:02:45,220
+leads.
+
+23
+00:02:45,320 --> 00:02:46,720
+So every step is the same.
+
+24
+00:02:47,280 --> 00:02:49,380
+A limp only happens if
+the feet take turns.
+
+25
+00:02:49,980 --> 00:02:50,980
+The flaw is the proof.
+
+26
+00:02:51,600 --> 00:02:52,400
+It walks.

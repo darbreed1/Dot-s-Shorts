@@ -23,6 +23,8 @@ import {FPS as ORCA_FPS, OrcaLongform} from './longform/orcas/OrcaLongform';
 import {END as ORCA_END} from './longform/orcas/timeline';
 import {OrcaThumbnail} from './longform/orcas/Thumbnail';
 import {FallingThumbnail} from './longform/falling/Thumbnail';
+import {FPS as FISH_FPS, FishChapter, FishLongform, LONGFORM_END as FISH_END, chapterWindow as fishWindow} from './longform/fish/FishLongform';
+import {FPS as WALK_FPS, WalkingChapter, WalkingLongform, LONGFORM_END as WALK_END, chapterWindow as walkWindow} from './longform/walking/Walking';
 
 // Every Short takes its size as props (default vertical 1080x1920) so it can be re-framed for 16:9 later.
 type Size = {width: number; height: number};
@@ -156,6 +158,60 @@ export const Root: React.FC = () => (
           width={1080}
           height={1920}
           defaultProps={{width: 1080, height: 1920, chapter: n + 1}}
+          calculateMetadata={({props}: {props: Size & {chapter: number}}) => ({width: props.width, height: props.height})}
+        />
+      );
+        })}
+    <Composition
+      id="WalkingLongform"
+      component={WalkingLongform as React.FC<Size>}
+      durationInFrames={Math.round(WALK_END * WALK_FPS)}
+      fps={WALK_FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{width: 1920, height: 1080}}
+      calculateMetadata={sized}
+    />
+    {/* chapters 1-5 of the walking-proteins long-form as vertical Shorts (chapter 6, the silence, is long-form only) */}
+    {[1, 2, 3, 4, 5].map((n) => {
+      const w = walkWindow(n);
+      return (
+        <Composition
+          key={`w${n}`}
+          id={`WalkingShort${n}`}
+          component={WalkingChapter as unknown as React.FC<Size & {chapter: number}>}
+          durationInFrames={Math.round((w.to - w.from) * WALK_FPS)}
+          fps={WALK_FPS}
+          width={1080}
+          height={1920}
+          defaultProps={{width: 1080, height: 1920, chapter: n}}
+          calculateMetadata={({props}: {props: Size & {chapter: number}}) => ({width: props.width, height: props.height})}
+        />
+      );
+    })}
+    <Composition
+      id="FishLongform"
+      component={FishLongform as React.FC<Size>}
+      durationInFrames={Math.round(FISH_END * FISH_FPS)}
+      fps={FISH_FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{width: 1920, height: 1080}}
+      calculateMetadata={sized}
+    />
+    {/* chapters 1-7 of the fish-out-of-water long-form as vertical Shorts (chapter 8, the ending, is long-form only) */}
+    {[1, 2, 3, 4, 5, 6, 7].map((n) => {
+      const w = fishWindow(n);
+      return (
+        <Composition
+          key={`f${n}`}
+          id={`FishShort${n}`}
+          component={FishChapter as unknown as React.FC<Size & {chapter: number}>}
+          durationInFrames={Math.round((w.to - w.from) * FISH_FPS)}
+          fps={FISH_FPS}
+          width={1080}
+          height={1920}
+          defaultProps={{width: 1080, height: 1920, chapter: n}}
           calculateMetadata={({props}: {props: Size & {chapter: number}}) => ({width: props.width, height: props.height})}
         />
       );

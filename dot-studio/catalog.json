@@ -368,5 +368,155 @@
       "https://www.nbcnews.com/world/iran/iran-israel-war-fordo-nuclear-site-trump-negotiations-reactors-rcna213923",
       "https://www.news4jax.com/news/2025/06/16/nuclear-agency-head-warns-of-radiological-and-chemical-contamination-inside-irans-main-nuclear-site/"
     ]
+  },
+  {
+    "id": "walking-proteins-longform",
+    "title": "Something is walking inside you",
+    "idea": "A protein called kinesin really walks, foot over foot, along tracks in your cells: 8 nm steps at one ATP each; we know it walks because it limps; dynein only walks the other way; the load can be a whole mitochondrion, moved in a stop-start shuffle; and you can't feel any of it.",
+    "topic": "Kinesin and dynein motor proteins; asymmetric hand-over-hand stepping (Asbury, Fehr and Block 2003); bidirectional cargo transport (Hancock 2014); fingernail growth as a scale for 8 nm (Yaemsiri 2010)",
+    "category": "biology",
+    "longformCategory": "human-body",
+    "alsoFits": [
+      "science-tech"
+    ],
+    "contentType": "fun fact",
+    "evergreen": true,
+    "lengthSeconds": 339.87,
+    "dateMade": "2026-11-04",
+    "compositionId": "WalkingLongform",
+    "script": "scripts/walking-proteins-longform.md",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Something is walking inside you",
+        "short": "WalkingShort1",
+        "video4k": "out/walking-proteins-short1-4K.mp4"
+      },
+      {
+        "n": 2,
+        "title": "One step, one battery",
+        "short": "WalkingShort2",
+        "video4k": "out/walking-proteins-short2-4K.mp4"
+      },
+      {
+        "n": 3,
+        "title": "It limps",
+        "short": "WalkingShort3",
+        "video4k": "out/walking-proteins-short3-4K.mp4"
+      },
+      {
+        "n": 4,
+        "title": "The one going backwards",
+        "short": "WalkingShort4",
+        "video4k": "out/walking-proteins-short4-4K.mp4"
+      },
+      {
+        "n": 5,
+        "title": "What's in the bag?",
+        "short": "WalkingShort5",
+        "video4k": "out/walking-proteins-short5-4K.mp4"
+      }
+    ],
+    "files": {
+      "video": "out/walking-proteins-longform-1080p.mp4",
+      "captions": "out/walking-proteins-longform.srt",
+      "scene": "src/longform/walking/",
+      "pictures": "images/walking-proteins/",
+      "voice": "public/walking-proteins/vo/"
+    },
+    "sources": [
+      "https://faculty.washington.edu/casbury/pdfs/Asbury%202003%20Science.pdf",
+      "https://www.sciencedaily.com/releases/2003/12/031208141257.htm",
+      "https://www.bme.psu.edu/labs/hancock-lab/papers/Hancock_NRMCB_Review_2014.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+    ]
+  },
+  {
+    "id": "fish-out-of-water-longform",
+    "title": "How long can a fish survive out of water?",
+    "idea": "Fish suffocate in air (30x more oxygen than water) because their gill plates collapse and stick together; the fish that leave the water found a second way to breathe (pleco stomach, walking catfish's tree-shaped organ, snakehead air chamber, mudskipper skin and water-filled gill chambers, lungfish lung and cocoon, rivulus skin and gill remodelling, 66 days in the lab), and all of them must stay wet.",
+    "topic": "Air-breathing and amphibious fishes; prompted by Alchetron's viral pleco Short (2026-11-02, ~1M views); Taylor's 66-day rivulus experiment; Ong, Stevens & Wright 2007 (J. Exp. Biol.); Wake Forest snakehead study (Bressman et al. 2019); Armbruster 1998 (pleco stomach)",
+    "category": "biology",
+    "longformCategory": "animals-nature",
+    "alsoFits": [
+      "science-tech"
+    ],
+    "contentType": "trending",
+    "evergreen": true,
+    "lengthSeconds": 410.24,
+    "dateMade": "2026-11-19",
+    "compositionId": "FishLongform",
+    "script": "scripts/fish-out-of-water-longform.md",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Why fish suffocate in air",
+        "short": "FishShort1",
+        "video4k": "out/fish-out-of-water-short1-4K.mp4",
+        "captions": "out/fish-out-of-water-short1.srt"
+      },
+      {
+        "n": 2,
+        "title": "Where does this fish breathe?",
+        "short": "FishShort2",
+        "video4k": "out/fish-out-of-water-short2-4K.mp4",
+        "captions": "out/fish-out-of-water-short2.srt"
+      },
+      {
+        "n": 3,
+        "title": "Catfish that cross the road",
+        "short": "FishShort3",
+        "video4k": "out/fish-out-of-water-short3-4K.mp4",
+        "captions": "out/fish-out-of-water-short3.srt"
+      },
+      {
+        "n": 4,
+        "title": "Can snakeheads really walk?",
+        "short": "FishShort4",
+        "video4k": "out/fish-out-of-water-short4-4K.mp4",
+        "captions": "out/fish-out-of-water-short4.srt"
+      },
+      {
+        "n": 5,
+        "title": "The fish that blinks",
+        "short": "FishShort5",
+        "video4k": "out/fish-out-of-water-short5-4K.mp4",
+        "captions": "out/fish-out-of-water-short5.srt"
+      },
+      {
+        "n": 6,
+        "title": "The fish that drowns",
+        "short": "FishShort6",
+        "video4k": "out/fish-out-of-water-short6-4K.mp4",
+        "captions": "out/fish-out-of-water-short6.srt"
+      },
+      {
+        "n": 7,
+        "title": "66 days out of water",
+        "short": "FishShort7",
+        "video4k": "out/fish-out-of-water-short7-4K.mp4",
+        "captions": "out/fish-out-of-water-short7.srt"
+      }
+    ],
+    "files": {
+      "video": "out/fish-out-of-water-longform-1080p.mp4",
+      "captions": "out/fish-out-of-water-longform.srt",
+      "scene": "src/longform/fish/",
+      "pictures": "images/fish-out-of-water/",
+      "voice": "public/fish-out-of-water/vo/"
+    },
+    "sources": [
+      "https://link.springer.com/chapter/10.1007/978-3-540-93985-6_5",
+      "https://www.nationalgeographic.com/animals/article/fish-lives-inside-logs-breathing-air-for-months",
+      "https://blog.nwf.org/2013/03/twenty-five-years-in-the-mud-how-a-quirky-little-fish-changed-my-life/",
+      "https://cob.silverchair.com/jeb/article-split/210/7/1109/17374/Gill-morphology-of-the-mangrove-killifish",
+      "https://fishbase.se/summary/51938",
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/walking-catfish/",
+      "https://www.agric.wa.gov.au/sites/gateway/files/Walking%20Catfish%20-%20National%20Resource%20Material.pdf",
+      "https://www.eurekalert.org/news-releases/863504",
+      "https://www.earthdate.org/episodes/fish-out-of-water",
+      "https://education.nationalgeographic.org/resource/west-african-lungfish/",
+      "https://www.youtube.com/shorts/_DJOTDzqlc8"
+    ]
   }
 ]

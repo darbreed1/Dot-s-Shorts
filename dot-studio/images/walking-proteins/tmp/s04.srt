@@ -1,0 +1,102 @@
+1
+00:02:54,357 --> 00:02:56,937
+There's another one, and
+it only walks the other
+
+2
+00:02:56,937 --> 00:02:57,737
+way.
+
+3
+00:02:57,777 --> 00:03:01,597
+Inside your cells, cargo
+travels along tiny tracks
+
+4
+00:03:01,597 --> 00:03:02,917
+called microtubules.
+
+5
+00:03:03,577 --> 00:03:06,577
+Heading out toward the edges
+of the cell, it's carried
+
+6
+00:03:06,577 --> 00:03:09,457
+by a protein called
+kinesin, a little two-footed
+
+7
+00:03:09,457 --> 00:03:10,257
+walker.
+
+8
+00:03:10,517 --> 00:03:13,517
+But things need to come
+back, too, like worn-out
+
+9
+00:03:13,517 --> 00:03:14,317
+parts.
+
+10
+00:03:14,617 --> 00:03:17,077
+Those ride with a different
+motor called dynein.
+
+11
+00:03:17,637 --> 00:03:20,917
+It's much bigger, and it
+walks back toward the centre.
+
+12
+00:03:20,917 --> 00:03:23,637
+Same tracks,
+opposite directions.
+
+13
+00:03:24,277 --> 00:03:26,697
+So how does each one
+know which way to go?
+
+14
+00:03:27,317 --> 00:03:29,377
+Neither of them turns
+around to check.
+
+15
+00:03:29,957 --> 00:03:31,317
+The answer is in the track.
+
+16
+00:03:31,877 --> 00:03:35,677
+A microtubule is built
+from pieces that all point
+
+17
+00:03:35,677 --> 00:03:38,877
+the same way, so its two
+ends aren't the same.
+
+18
+00:03:39,437 --> 00:03:42,537
+Kinesin only walks toward
+one of them, called
+
+19
+00:03:42,537 --> 00:03:43,357
+the plus end.
+
+20
+00:03:43,877 --> 00:03:46,017
+Dynein only walks
+toward the other.
+
+21
+00:03:46,017 --> 00:03:49,757
+The track is a one-way
+sign, and each walker reads
+
+22
+00:03:49,757 --> 00:03:50,817
+it the opposite way.

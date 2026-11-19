@@ -1,0 +1,11 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: Failed to launch the browser process!
+Troubleshooting: https://remotion.dev/docs/troubleshooting/browser-launch
+    at Socket.onClose (file:///C:/Users/user/Documents/Dot/dot-studio/node_modules/@remotion/renderer/dist/esm/index.mjs:3390:14)
+    at Socket.emit (node:events:526:24)
+    at Pipe.<anonymous> (node:net:362:12)
+
+Node.js v24.22.1

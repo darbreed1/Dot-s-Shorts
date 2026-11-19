@@ -1,0 +1,101 @@
+1
+00:01:00,724 --> 00:01:02,164
+Each step is eight nanometres.
+
+2
+00:01:02,764 --> 00:01:04,504
+One step, one battery.
+
+3
+00:01:05,024 --> 00:01:07,764
+That's the walk of kinesin,
+a protein that carries
+
+4
+00:01:07,764 --> 00:01:11,364
+cargo along tiny tracks
+inside your cells, one foot
+
+5
+00:01:11,364 --> 00:01:12,164
+over the other.
+
+6
+00:01:12,504 --> 00:01:15,864
+The battery is a molecule
+called ATP, your cells'
+
+7
+00:01:15,864 --> 00:01:16,664
+fuel.
+
+8
+00:01:16,664 --> 00:01:19,764
+Kinesin grabs one, breaks
+it, and that gives it
+
+9
+00:01:19,764 --> 00:01:21,564
+the push for exactly one step.
+
+10
+00:01:22,144 --> 00:01:25,564
+Break another, take another
+step, but eight nanometres.
+
+11
+00:01:26,264 --> 00:01:27,504
+How small is that, really?
+
+12
+00:01:28,084 --> 00:01:30,684
+A nanometre is a millionth
+of a millimetre, which
+
+13
+00:01:30,684 --> 00:01:31,484
+doesn't help much.
+
+14
+00:01:32,064 --> 00:01:32,964
+So let's try a ruler.
+
+15
+00:01:33,544 --> 00:01:35,024
+A millimetre is far too big.
+
+16
+00:01:35,544 --> 00:01:38,284
+A typical human hair is
+about 10,000 steps wide,
+
+17
+00:01:38,804 --> 00:01:39,784
+still hard to picture.
+
+18
+00:01:40,344 --> 00:01:41,664
+So let's try time instead.
+
+19
+00:01:42,284 --> 00:01:45,004
+Your fingernails are growing
+right now, very slowly.
+
+20
+00:01:45,604 --> 00:01:48,244
+On average, they grow about
+eight nanometres every
+
+21
+00:01:48,244 --> 00:01:49,044
+six seconds.
+
+22
+00:01:49,624 --> 00:01:50,704
+So wait six seconds.
+
+23
+00:01:56,004 --> 00:01:59,204
+Your fingernail just
+grew by one kinesin step.
