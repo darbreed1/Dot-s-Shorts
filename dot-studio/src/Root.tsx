@@ -23,6 +23,7 @@ import {FPS as ORCA_FPS, OrcaLongform} from './longform/orcas/OrcaLongform';
 import {END as ORCA_END} from './longform/orcas/timeline';
 import {OrcaThumbnail} from './longform/orcas/Thumbnail';
 import {FallingThumbnail} from './longform/falling/Thumbnail';
+import {FishThumbnail} from './longform/fish/Thumbnail';
 import {FPS as FISH_FPS, FishChapter, FishLongform, LONGFORM_END as FISH_END, chapterWindow as fishWindow} from './longform/fish/FishLongform';
 import {FPS as WALK_FPS, WalkingChapter, WalkingLongform, LONGFORM_END as WALK_END, chapterWindow as walkWindow} from './longform/walking/Walking';
 
@@ -135,6 +136,7 @@ export const Root: React.FC = () => (
     />
     <Composition id="OrcaThumbnail" component={OrcaThumbnail} durationInFrames={1} fps={60} width={1920} height={1080} />
     <Composition id="FallingThumbnail" component={FallingThumbnail} durationInFrames={1} fps={60} width={1920} height={1080} />
+    <Composition id="FishThumbnail" component={FishThumbnail} durationInFrames={1} fps={60} width={1920} height={1080} />
     <Composition
       id="FallingLongform"
       component={FallingLongform as React.FC<Size>}
