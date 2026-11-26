@@ -59,8 +59,11 @@ the latest edited version (`SKILL.md` + a `.zip` for re-uploading) so changes ar
 the local copy (both `dot-script` and `cutout-cartoon-shorts` are kept there).
 
 Tools: from 2026-11-26 (GTA 6 long-form on), new generation goes through the user's Higgsfield API account
-(dashboard https://open.higgsfield.ai/dashboard), not the Higgsfield connector. The connector account may still be
-used to fetch pictures already in its library that haven't been imported. Never paste the API key into chat or commit
+(dashboard https://open.higgsfield.ai/dashboard), not the Higgsfield connector (the connector has no credits; it may
+only be used to fetch pictures already in its library). REST API: `https://api.higgsfield.ai`, header
+`Authorization: Key <id>:<secret>` (the key is the one line in `Documents/higgs.txtapi`), `GET /models` lists the
+account's models, `POST /estimate/<model>` is a free price check. As of 2026-11-26 the account has NO audio/voice
+models and NO GPT Image 2.5 (image edit options: Seedream 5.0 Pro, Kling Image 4.0, Qwen Image 3; none transparent). Never paste the API key into chat or commit
 it. Earlier episodes used the connector tools (generate_image_batch / generate_audio_batch, then
 jobs_wait); either way, record result files in `images/<slug>/jobs.json` and download with `python images/lib/fetch.py`. The
 `higgsfield` command-line tool is not installed on this PC. Shared helpers in `dot-studio/images/lib/`: `words.py`
