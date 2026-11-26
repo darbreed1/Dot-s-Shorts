@@ -58,8 +58,11 @@ The skill itself lives in the user's claude.ai account; the local copy syncs fro
 the latest edited version (`SKILL.md` + a `.zip` for re-uploading) so changes are not lost when the sync overwrites
 the local copy (both `dot-script` and `cutout-cartoon-shorts` are kept there).
 
-Tools: Higgsfield is used through the Higgsfield connector tools (generate_image_batch / generate_audio_batch, then
-jobs_wait; record result files in `images/<slug>/jobs.json` and download with `python images/lib/fetch.py`). The
+Tools: from 2026-11-26 (GTA 6 long-form on), new generation goes through the user's Higgsfield API account
+(dashboard https://open.higgsfield.ai/dashboard), not the Higgsfield connector. The connector account may still be
+used to fetch pictures already in its library that haven't been imported. Never paste the API key into chat or commit
+it. Earlier episodes used the connector tools (generate_image_batch / generate_audio_batch, then
+jobs_wait); either way, record result files in `images/<slug>/jobs.json` and download with `python images/lib/fetch.py`. The
 `higgsfield` command-line tool is not installed on this PC. Shared helpers in `dot-studio/images/lib/`: `words.py`
 (word times), `captions.py` (burned-in captions + .srt), `sfx.py` (trim and normalise sounds), `tighten.py`,
 `cutout.py`, `stills.mjs` (contact-sheet stills), `render.mjs` (final render).
@@ -114,18 +117,27 @@ Keep this table in step with `catalog.json` (add a row when an episode is finish
 | 2026-11-03 | crocodiles-survived | Why did crocodiles survive the asteroid? | current affairs | animals-nature | 30.9 s |
 | 2026-11-03 | falling-longform | What actually happens when you fall (long-form, 16:9; 4 chapter Shorts FallingShort1-4) | fun fact | science-tech | 6 min 59 s |
 | 2026-11-03 | pickaxe-mountain-fallout | Would bombing Pickaxe Mountain cause nuclear fallout? | trending | science-tech | 32.1 s |
+<<<<<<< HEAD
 | 2026-11-04 | walking-proteins-longform | Something is walking inside you (long-form, 16:9; 5 chapter Shorts WalkingShort1-5) | fun fact | human-body | 5 min 40 s |
 | 2026-11-19 | fish-out-of-water-longform | How long can a fish survive out of water? (long-form, 16:9; 7 chapter Shorts FishShort1-7) | trending | animals-nature | 6 min 50 s |
 
 Content types so far: current affairs 4, fun fact 5 (three long-forms), trending 3 (one long-form), niche 1. Coverage gaps to fill
 next: no everyday-mysteries episode yet (recorded-voice is ready to go); human-body has only the walking-proteins
 long-form (wrinkly-fingers is ready); niche is the thinnest type.
+=======
+| 2026-11-05 | computer-longform | How a computer actually works (long-form, 16:9; 6 chapter Shorts ComputerShort1-6, publish 3, 1, 5, 2, 4) | fun fact | science-tech | 5 min 2 s |
+
+Content types so far: current affairs 4, fun fact 5 (three long-forms), trending 2, niche 1. Coverage gaps to fill
+next: no human-body or everyday-mysteries episode yet (wrinkly-fingers and recorded-voice are ready to go);
+niche is the thinnest type.
+>>>>>>> cd972e18a0b96abd334b738f77b42f23f9aad0bb
 
 ## Scripts not produced yet
 
 | Slug | Status |
 |------|--------|
 | perseverance-driving-record | Pitched 2026-11-02, not chosen (current affairs, space; dates quickly) |
+| gta6-longform | Approved 2026-11-26 (trending, science-tech; long-form ~7 min, 7 chapter Shorts), in production |
 | brain-chip-longform | Long-form draft (~6-7 min), not produced |
 | wrinkly-fingers | Pitched 2026-11-03, not chosen yet (fun fact, human body; evergreen) |
 | recorded-voice | Pitched 2026-11-03, not chosen yet (everyday mystery, human body; evergreen) |
